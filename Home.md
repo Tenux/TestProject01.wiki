@@ -1,0 +1,1 @@
+Tenux开源社区在Github申请帐号，发现已经被您使用了，目前使用的是https://github.com/TenuxOpen。还是非常希望能够使用Tenux这个名字，方便的话联系我（wangshb@vip.qq.com，+86-13387892890)，非常感谢。
